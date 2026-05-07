@@ -1,0 +1,315 @@
+# ============================================================
+# .gitignore robusto
+# Projeto web/HTML/CSS/JS + Python + geradores locais
+# Autor: Hagliberto Alves de Oliveira
+# ============================================================
+
+
+# ============================================================
+# 1. ARQUIVOS COMPACTADOS / PACOTES GERADOS
+# ============================================================
+
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.xz
+
+
+# ============================================================
+# 2. PYTHON - CACHE, AMBIENTES E BUILD
+# ============================================================
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+
+# Build/distribuição Python
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Arquivos de cobertura/testes
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+
+# ============================================================
+# 3. NODE / FRONTEND
+# ============================================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json.tmp
+
+# Builds comuns
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+.cache/
+.parcel-cache/
+coverage/
+
+
+# ============================================================
+# 4. ARQUIVOS DE SISTEMA OPERACIONAL
+# ============================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+
+# ============================================================
+# 5. EDITORES / IDEs
+# ============================================================
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# JetBrains
+.idea/
+
+# Sublime / outros
+*.sublime-workspace
+*.sublime-project
+
+# Vim / Nano / Emacs
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+*.temp
+*~
+
+
+# ============================================================
+# 6. LOGS, TEMPORÁRIOS E DEBUG
+# ============================================================
+
+logs/
+log/
+*.log
+debug.log
+error.log
+temp/
+tmp/
+.cache/
+*.pid
+*.seed
+*.pid.lock
+
+
+# ============================================================
+# 7. SEGREDOS / CREDENCIAIS / CONFIGURAÇÕES LOCAIS
+# ============================================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+
+secrets/
+credentials/
+private/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Google / Apps Script / Service Account
+service-account*.json
+credentials*.json
+token*.json
+client_secret*.json
+
+# Chaves locais diversas
+id_rsa
+id_rsa.pub
+*.ppk
+
+
+# ============================================================
+# 8. BANCO DE DADOS LOCAL / STORAGE LOCAL
+# ============================================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+
+local_storage/
+session_storage/
+storage/
+data/local/
+data/tmp/
+
+
+# ============================================================
+# 9. ARQUIVOS GERADOS PELO PROJETO
+# ============================================================
+
+# Saídas geradas automaticamente
+output/
+outputs/
+export/
+exports/
+generated/
+gerado/
+gerados/
+
+# Backups locais
+backup/
+backups/
+bkp/
+*.backup
+*.old
+*.orig
+
+# Relatórios/exportações
+relatorios/
+reports/
+*.csv
+*.xlsx
+*.xls
+*.ods
+*.pdf
+
+
+# ============================================================
+# 10. SERVIDOR LOCAL / CRUD LOCAL
+# ============================================================
+
+# Arquivos temporários do editor local
+.editor-cache/
+.local-server/
+crud-cache/
+page-editor-cache/
+
+# Possíveis snapshots gerados antes de editar páginas
+snapshots/
+restore-points/
+
+
+# ============================================================
+# 11. DEPLOY / HOSPEDAGEM
+# ============================================================
+
+# Cloudflare / Vercel / Netlify
+.cloudflare/
+.vercel/
+.netlify/
+
+# Builds estáticos
+public/build/
+site/
+_static_build/
+
+# GitHub Pages temporário
+.gh-pages/
+
+
+# ============================================================
+# 12. TESTES / COVERAGE FRONTEND
+# ============================================================
+
+coverage/
+.nyc_output/
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+test-results/
+
+
+# ============================================================
+# 13. ARQUIVOS GRANDES / MÍDIA LOCAL
+# ============================================================
+
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.flac
+*.ogg
+
+# Imagens exportadas/testes temporários
+*.psd
+*.ai
+*.sketch
+
+
+# ============================================================
+# 14. EXCEÇÕES ÚTEIS
+# ============================================================
+
+# Manter exemplos de configuração
+!.env.example
+!.env.sample
+
+# Manter arquivos importantes do projeto
+!README.md
+!LICENSE
+!.gitignore
+
+# Manter pastas estruturais mesmo vazias, se tiverem .gitkeep
+!.gitkeep
+!*/.gitkeep
