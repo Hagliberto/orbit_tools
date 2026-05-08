@@ -6,17 +6,21 @@ ORBIT TOOLS — EXECUÇÃO
    Exemplos:
    - VS Code + Live Server
    - Python: python -m http.server 8000
-4. Abra index.html pelo navegador (ou via servidor local).
+4. Abra index.html pelo navegador ou pelo servidor local.
 
 FERRAMENTAS INCLUÍDAS
 - Juntar PDF
 - Dividir PDF
 - Girar PDF
 - Marca d'água
+- Organizar PDF
+- Digitalizar em PDF
+- Números de página
+- Recortar PDF
 - Converter imagem
 - Redimensionar imagem
 - Comprimir imagem
-- Remover fundo simples (melhor com fundo uniforme)
+- Remover fundo
 
 OBSERVAÇÃO
-As bibliotecas PDF-lib e JSZip são carregadas por CDN.
+As bibliotecas PDF-lib, PDF.js e JSZip são carregadas por CDN.
