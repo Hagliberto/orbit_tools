@@ -1,5 +1,5 @@
 :root {
-  --radius: 220px;
+  --radius: 292px;
   --curtain-color: #ffffff;
 }
 
@@ -60,8 +60,8 @@ body::after {
 
 .star-menu {
   position: relative;
-  width: 760px;
-  height: 760px;
+  width: min(920px, 96vw);
+  height: min(920px, 96vh);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -184,8 +184,8 @@ body::after {
 
 .menu-item {
   position: absolute;
-  width: 108px;
-  height: 108px;
+  width: 104px;
+  height: 104px;
   border-radius: 50%;
   border: 1px solid rgba(255,255,255,.18);
   background: radial-gradient(circle at 50% 30%, rgba(255,255,255,.12), rgba(10,15,28,.80));
